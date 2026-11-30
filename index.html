@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fb"><meta name="description" content="Flashcard dan growth tracker belajar Mandarin HSK 3">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>HSK 3 &amp; HSK 4 Study Space</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">汉</div><div><strong>HSK 3</strong><small>Study Space</small></div></div>
+  <div class="profile-mini"><div class="avatar">学</div><div><b id="profileName">Guest learner</b><small id="profileMode">Local preview</small></div></div>
+  <nav class="nav">
+    <button class="nav-item active" data-view="dashboard"><span>⌂</span> Dashboard</button>
+    <button class="nav-item" data-view="lessons"><span>▤</span> HSK 3 Lessons</button>
+    <button class="nav-item" data-view="hsk4"><span>四</span> HSK 4</button>
+    <button class="nav-item" data-view="flashcards"><span>▧</span> Flashcards</button>
+    <button class="nav-item" data-view="progress"><span>◷</span> Growth tracker</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="daily-mini"><small>DAILY TARGET</small><b>1 lesson · 3 sessions</b><div class="mini-track"><i id="sideDailyBar"></i></div><small id="sideDailyText">0 / 3 sessions</small></div><button class="nav-item" data-view="settings"><span>⚙</span> Settings</button><button class="nav-item" id="loginBtn"><span>⇥</span> Login / Sync</button></div>
+</aside>
+<main class="main-area">
+<header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div><p class="eyebrow" id="dateLabel">YOUR LEARNING SPACE</p><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="streak-chip">🔥 <b id="streakCount">0</b> day streak</span><button class="theme-btn" id="themeBtn" aria-label="Ganti tema">☾</button><button class="user-btn" id="topLogin">Sign in</button></div></header>
+<div class="content" id="content"></div>
+<footer>HSK 3 Study Space <span>·</span> Personal learning dashboard</footer>
+</main></div>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop hidden" id="modal"><div class="modal"><button class="modal-close" id="modalClose">×</button><div id="modalBody"></div></div></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

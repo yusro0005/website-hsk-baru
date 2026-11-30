@@ -1,0 +1,15 @@
+{
+  "name": "HSK 3 & HSK 4 Study Space",
+  "short_name": "HSK Study Space",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#6658d3",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
